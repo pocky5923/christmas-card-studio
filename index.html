@@ -1,0 +1,175 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Christmas Card Studio</title><style id="studio-style">
+:root{color-scheme:dark;--bg:#16222b;--ink:#f4ead8;--accent:#d9b77d;--ratio:.8;--panel:#202b31}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 50% 32%,#31434b55,transparent 70%),var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans TC","Microsoft JhengHei",sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.4;cursor:default}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}[hidden]{display:none!important}.shell{max-width:1120px;margin:0 auto;padding:23px 24px 22px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px}.brand{font-size:10px;letter-spacing:.23em;text-transform:uppercase;color:var(--accent)}h1{font:500 20px/1.4 Georgia,"Noto Serif TC",serif;letter-spacing:.06em;margin:5px 0 0;overflow-wrap:anywhere}.outline,.ghost,.primary{border-radius:999px;padding:9px 15px;line-height:1.3;font-size:13px;white-space:nowrap}.outline{background:transparent;color:inherit;border:1px solid #f4ead85c}.ghost{background:none;color:inherit;border:1px solid transparent}.primary{background:var(--accent);color:#201b18;border:1px solid transparent;font-weight:650}.main{display:flex;flex-direction:column;align-items:center;gap:14px}.art{position:relative;width:min(100%,760px,calc(max(300px,100svh - 200px) * var(--ratio)));aspect-ratio:var(--ratio);overflow:hidden;border-radius:10px;background:#1e3037;border:1px solid #d9b77d45;box-shadow:0 22px 80px #0005}.art iframe{display:block;width:100%;height:100%;border:0}.empty{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:15px;padding:24px;background:radial-gradient(ellipse,#45606445,transparent 80%);position:relative}.empty:before{content:"";position:absolute;inset:12px;border:1px solid #d9b77d45;border-radius:5px;pointer-events:none}.mark{font:400 40px Georgia,serif;color:var(--accent)}.empty h2{font:400 clamp(22px,4vw,36px) Georgia,"Noto Serif TC",serif;margin:0}.empty p{font-size:13px;color:#c1c9ca;line-height:1.8;margin:0;max-width:26em}.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:9px;min-height:39px}.dots{display:flex;gap:7px;align-items:center}.dot{padding:0;width:9px;height:9px;border:0;border-radius:50%;background:currentColor;color:inherit;opacity:.3}.dot[aria-current=true]{background:var(--accent);opacity:1}.note,.status{font-size:12px;line-height:1.65;overflow-wrap:anywhere;color:#d3d0c6}.note{text-align:center;max-width:680px}.notice{font-size:12px;border:1px solid #e6bd83;padding:8px 13px;border-radius:8px;max-width:660px;white-space:pre-wrap;overflow-wrap:anywhere}.editor{position:fixed;z-index:5;top:78px;right:max(18px,calc((100vw - 1120px)/2));width:min(420px,calc(100vw - 36px));max-height:calc(100svh - 96px);overflow:auto;padding:20px;background:var(--panel);border:1px solid #f4ead826;border-radius:17px;box-shadow:0 22px 70px #0009}.editor h2{font-size:17px;margin:0}.editor h3{font-size:12px;letter-spacing:.1em;color:var(--accent);margin:17px 0 8px}.editor p{font-size:12px;line-height:1.7;color:#d0d0c7;margin:10px 0}.row{display:flex;align-items:center;justify-content:space-between;gap:8px}.actions{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}.drop{border:1px dashed #d9b77d88;border-radius:11px;padding:17px 9px;text-align:center;background:#ffffff04}.drop.over{background:#d9b77d24}.drop small{display:block;margin-top:9px;color:#c6c9c6;font-size:11px}.field{display:flex;flex-direction:column;gap:5px;margin:8px 0;font-size:12px;color:#d4d6d1}.field input,.field textarea,.field select{width:100%;border:1px solid #ffffff27;border-radius:7px;background:#142026;color:var(--ink);padding:9px;min-width:0}.field textarea{resize:vertical}.fields{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}.code{font:12px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;min-height:160px;tab-size:2}.assets{display:grid;gap:6px;max-height:160px;overflow:auto}.asset{font-size:12px;display:flex;align-items:center;justify-content:space-between;gap:9px;overflow-wrap:anywhere}.asset button{padding:4px 10px}.status{white-space:pre-wrap;color:#e6cba4}.error{color:#ffb8b3}.public .top{justify-content:center;text-align:center}.public .brand,.public #toolsBtn,.public .editor,.public #note{display:none}.public .art{width:min(100%,780px,calc(max(300px,100svh - 150px) * var(--ratio)))}.public .top{margin-bottom:12px}a{color:var(--accent)}@media(max-width:560px){.shell{padding:15px 13px 20px}h1{font-size:16px}.brand{font-size:9px}.outline,.ghost,.primary{font-size:12px;padding:8px 12px}.editor{top:65px;right:10px;width:calc(100vw - 20px);max-height:calc(100svh - 78px)}.art,.public .art{width:min(100%,calc(max(280px,100svh - 155px) * var(--ratio)))}.nav{gap:4px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><template id="layout">
+<div class="shell">
+<header class="top"><div><div class="brand">Christmas Card Studio · 互動賀卡</div><h1 id="title">未命名賀卡</h1></div><button class="outline" id="toolsBtn" aria-controls="editor" aria-expanded="false">製作 / 載入</button></header>
+<main class="main"><div class="art" id="art"><div class="empty" id="empty"><div class="mark" aria-hidden="true">✳</div><h2 id="emptyTitle">一張等待創作的卡片</h2><p id="emptyText">上傳 JavaScript 或賀卡 JSON，讓插畫、動畫及互動故事在此呈現。</p><button id="openBtn" class="primary">開始製作</button></div></div>
+<nav id="nav" class="nav" aria-label="賀卡操作" hidden><button id="prev" class="ghost">上一頁</button><div class="dots" id="dots"></div><button id="next" class="primary">下一頁</button><button id="pause" class="ghost" aria-pressed="false">暫停動畫</button><button id="restart" class="outline">重新播放</button><button id="full" class="ghost">全螢幕</button></nav>
+<div id="notice" class="notice" role="status" hidden></div><div class="note" id="note">在瀏覽器本機創作 · 無需登入 · 賀卡由你決定</div></main></div>
+<aside id="editor" class="editor" aria-label="賀卡工作室" hidden><div class="row"><h2>你的賀卡工作室</h2><button id="close" class="ghost" aria-label="關閉製作工具">✕</button></div>
+<p>請將 AI 產生的 JavaScript 或本平台的 JSON 套件載入。只執行可信任的程式；上傳內容不會自動寫入 GitHub。</p>
+<div class="drop" id="drop"><strong>拖曳 JS / JSON 到這裡</strong><div class="actions" style="justify-content:center"><button id="upload" class="primary">選擇賀卡檔</button></div><input id="file" type="file" accept=".js,.json,text/javascript,application/json" hidden><small>JS 最大 512 KiB · 完整套件最大 8 MiB</small></div>
+<h3>01　卡片設定</h3><label class="field">卡片名稱<input id="name" maxlength="100" value="未命名賀卡"></label><div class="fields"><label class="field">寄件人<input id="sender" maxlength="100"></label><label class="field">收件人<input id="recipient" maxlength="100"></label></div><label class="field">祝福文字<textarea id="message" rows="2" maxlength="2000"></textarea></label><label class="field">畫面比例<select id="ratio"><option value="4:5">4:5 · 直式賀卡</option><option value="16:9">16:9 · 橫式</option><option value="4:3">4:3 · 橫式</option><option value="1:1">1:1 · 正方形</option><option value="9:16">9:16 · 手機直式</option></select></label>
+<h3>02　互動程式碼</h3><label class="field">JavaScript（純 JS，不含 script 標籤）<textarea id="code" class="code" rows="7" spellcheck="false" placeholder="// CardStudio.root"></textarea></label><div class="actions"><button id="run" class="primary">執行預覽</button><button id="stop" class="outline">停止</button><button id="prompt" class="outline">下載 AI 開發指令</button></div>
+<h3>03　圖片及音訊素材</h3><input id="assetFile" type="file" accept="image/png,image/jpeg,image/webp,image/gif,audio/mpeg,audio/wav,audio/ogg,audio/mp4,audio/x-m4a" multiple hidden><button id="addAsset" class="outline">＋ 加入素材</button><div class="assets" id="assets"></div>
+<h3>04　儲存與分享</h3><div class="actions"><button id="save" class="outline">儲存本機草稿</button><button id="restore" class="outline">讀取草稿</button><button id="share" class="outline">複製短卡分享網址</button><button id="exportHtml" class="primary">匯出獨立 HTML</button></div>
+<label class="field">固定網址的卡片代號<input id="slug" maxlength="64" placeholder="winter-2026"></label><div class="actions"><button id="exportJson" class="outline">下載賀卡 JSON</button><button id="fixed" class="outline">複製預定固定網址</button></div><p>固定網址需先將 JSON 提交至 GitHub 的 <code>cards/</code> 目錄。短卡網址及 HTML 內含原始程式與文字，並非加密或私人存取控制。</p>
+<div id="status" class="status" role="status"></div></aside>
+</template><script id="app-script">function runtime(){
+  "use strict";
+  const input=JSON.parse(document.getElementById("payload").textContent);
+  const root=document.getElementById("root");
+  let scenes=[], index=0, cleanup=null, paused=false, resumed=[], pauseCallbacks=new Set(), resizeCallbacks=new Set(), pausedAnimations=[];
+  const report=(type,details={})=>parent.postMessage({studio:1,token:input.token,type,...details},"*");
+  function failure(error){report("error",{message:String(error?.message||error).slice(0,2000)});}
+  window.addEventListener("error",e=>failure(e.message));
+  window.addEventListener("unhandledrejection",e=>failure(e.reason));
+  const notify=()=>report("scenes",{index,scenes:scenes.map(s=>({label:String(s.label||"場景").slice(0,40),nextLabel:String(s.nextLabel||"").slice(0,40)}))});
+  function setPaused(value){
+    if(paused===value)return; paused=value;
+    root.classList.toggle("paused",paused);
+    if(paused){resumed=[...document.querySelectorAll("audio,video")].filter(e=>!e.paused);resumed.forEach(e=>e.pause());pausedAnimations=(document.getAnimations?.()||[]).filter(a=>a.playState==="running");pausedAnimations.forEach(a=>a.pause());}
+    else{pausedAnimations.forEach(a=>{try{a.play()}catch{}});pausedAnimations=[];resumed.forEach(e=>e.play().catch(()=>{}));resumed=[];}
+    root.querySelectorAll("svg").forEach(s=>{try{paused?s.pauseAnimations?.():s.unpauseAnimations?.()}catch{}});
+    pauseCallbacks.forEach(fn=>{try{fn(paused)}catch(e){failure(e)}});
+    report("pause",{paused});
+  }
+  function go(n){
+    if(!scenes.length||!Number.isInteger(n))return;
+    if(cleanup){try{cleanup()}catch(e){failure(e)}cleanup=null}
+    setPaused(false);root.replaceChildren();index=((n%scenes.length)+scenes.length)%scenes.length;
+    try{const result=scenes[index].render(root,api);if(typeof result==="function")cleanup=result;}catch(e){failure(e)}
+    notify();
+  }
+  const api=Object.freeze({version:"1.0",root,meta:Object.freeze({...input.card.meta}),assets:Object.freeze({...input.card.assets}),asset:(name)=>Object.hasOwn(input.card.assets,name)?input.card.assets[name]:null,
+    setScenes(list){if(!Array.isArray(list)||list.length<1||list.length>12||list.some(s=>!s||typeof s.render!=="function"))throw Error("setScenes 需要 1–12 個含 render 函式的場景");scenes=list.slice();go(0)},
+    go,next:()=>go(index+1),previous:()=>go(index-1),get paused(){return paused},
+    onPause(fn){if(typeof fn!=="function")throw Error("需要函式");pauseCallbacks.add(fn);return()=>pauseCallbacks.delete(fn)},
+    onResize(fn){if(typeof fn!=="function")throw Error("需要函式");resizeCallbacks.add(fn);fn({width:root.clientWidth,height:root.clientHeight});return()=>resizeCallbacks.delete(fn)},
+    log:(...args)=>report("log",{message:args.map(String).join(" ").slice(0,2000)})});
+  Object.defineProperty(window,"CardStudio",{value:api,writable:false,configurable:false});
+  window.addEventListener("resize",()=>resizeCallbacks.forEach(fn=>{try{fn({width:root.clientWidth,height:root.clientHeight})}catch(e){failure(e)}}));
+  window.addEventListener("message",e=>{if(e.source!==parent||!e.data||e.data.token!==input.token)return;const m=e.data;if(m.action==="go")go(m.index);if(m.action==="pause")setPaused(!!m.paused)});
+  const user=document.createElement("script");user.textContent=input.card.code;document.body.append(user);notify();report("ready");
+}
+(function boot(){
+"use strict";
+const $=id=>document.getElementById(id), MAX=8*1024*1024, JS_MAX=512*1024, KEY="card-studio-v2-draft", RATIOS=["4:5","16:9","4:3","1:1","9:16"];
+const utf8=s=>new TextEncoder().encode(s).length;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const json=s=>JSON.stringify(s).replace(/</g,"\\u003c").replace(/\u2028/g,"\\u2028").replace(/\u2029/g,"\\u2029");
+const getSlug=()=>{const v=$("slug").value.trim();if(!/^[a-z0-9][a-z0-9-]{0,63}$/.test(v))throw Error("卡片代號限小寫英文、數字及連字號");return v};
+const dataOK=s=>typeof s==="string"&&/^data:(image\/(?:png|jpeg|webp|gif)|audio\/(?:mpeg|mp3|wav|x-wav|ogg|mp4|x-m4a));base64,[A-Za-z0-9+/]+={0,2}$/i.test(s);
+const blank=()=>({version:1,meta:{title:"未命名賀卡",sender:"",recipient:"",message:"",ratio:"4:5"},code:"",assets:{}});
+function validate(raw,requireCode=true){
+ if(!raw||typeof raw!=="object"||raw.version!==1||typeof raw.code!=="string")throw Error("需要本平台 version:1 的 JS 賀卡套件（JSON 含 code 欄位）");
+ if(requireCode&&!raw.code.trim())throw Error("請先加入 JavaScript");
+ if(utf8(raw.code)>JS_MAX)throw Error("JavaScript 超過 512 KiB");
+ const m=raw.meta||{}, ratio=RATIOS.includes(m.ratio)?m.ratio:"4:5";
+ const meta={title:String(m.title||"未命名賀卡").slice(0,100),sender:String(m.sender||"").slice(0,100),recipient:String(m.recipient||"").slice(0,100),message:String(m.message||"").slice(0,2000),ratio};
+ const assets=Object.create(null), source=raw.assets??{};
+ if(typeof source!=="object"||Array.isArray(source))throw Error("素材必須是名稱對應 data URL 的物件");
+ if(Object.keys(source).length>40)throw Error("素材最多 40 個");
+ for(const [name,data] of Object.entries(source)){if(!name||name.length>128||!dataOK(data))throw Error("不支援的素材："+name);assets[name]=data}
+ const p={version:1,meta,code:raw.code,assets};if(utf8(JSON.stringify(p))>MAX)throw Error("賀卡套件超過 8 MiB");return p;
+}
+let pkg=blank(), active=null, frame=null, token="", index=0, sceneList=[], paused=false, isPublic=false;
+document.body.append($("layout").content.cloneNode(true));
+function status(t,error=false){$("status").textContent=t;$("status").classList.toggle("error",error);if(error){$("notice").textContent=t;$("notice").hidden=false}}
+function clearNotice(){$("notice").hidden=true;$("notice").textContent=""}
+function editor(open){if(isPublic)return;$("editor").hidden=!open;$("toolsBtn").setAttribute("aria-expanded",String(open));if(open)$("name").focus()}
+function size(p){const [w,h]=p.meta.ratio.split(":").map(Number);document.documentElement.style.setProperty("--ratio",String(w/h));$("title").textContent=p.meta.title;document.title=p.meta.title+" · Christmas Card Studio"}
+function sync(){
+ $("name").value=pkg.meta.title;$("sender").value=pkg.meta.sender;$("recipient").value=pkg.meta.recipient;$("message").value=pkg.meta.message;$("ratio").value=pkg.meta.ratio;$("code").value=pkg.code;
+ drawAssets();size(pkg);
+}
+function collect(requireCode=true){
+ return validate({...pkg,meta:{title:$("name").value,sender:$("sender").value,recipient:$("recipient").value,message:$("message").value,ratio:$("ratio").value},code:$("code").value},requireCode);
+}
+function drawAssets(){
+ const el=$("assets");el.replaceChildren();
+ for(const name of Object.keys(pkg.assets)){const row=document.createElement("div");row.className="asset";const label=document.createElement("span");label.textContent=name;const b=document.createElement("button");b.className="ghost";b.textContent="移除";b.addEventListener("click",()=>{delete pkg.assets[name];drawAssets()});row.append(label,b);el.append(row)}
+}
+function install(p){pkg=p;sync();stop();clearNotice();status("已載入。請執行預覽。")}
+function stop(){if(frame){frame.remove();frame=null}token="";sceneList=[];index=0;paused=false;$("nav").hidden=true;$("empty").hidden=false;$("emptyTitle").textContent=active?"賀卡已載入":"一張等待創作的卡片";$("emptyText").textContent=active?"開啟前請確認賀卡來自可信任的寄件者。":"上傳 JavaScript 或賀卡 JSON，讓插畫、動畫及互動故事在此呈現。";$("openBtn").textContent=active?"開啟互動賀卡":"開始製作"}
+function frameDoc(p,t){
+ const csp="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; font-src data:; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'";
+ return '<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="'+csp+'"><meta name="referrer" content="no-referrer"><style>html,body,#root{margin:0;width:100%;height:100%;overflow:hidden;box-sizing:border-box}body{font-family:system-ui,sans-serif}#root{position:relative}#root.paused,#root.paused *{animation-play-state:paused!important}@media(prefers-reduced-motion:reduce){#root *{animation-duration:.001ms!important;transition-duration:.001ms!important}}</style></head><body><div id="root"></div><script id="payload" type="application/json">'+json({card:p,token:t})+'</'+'script><script>('+runtime.toString()+')();</'+'script></body></html>';
+}
+function start(p){
+ stop();clearNotice();active=p;size(p);token=Array.from(crypto.getRandomValues(new Uint8Array(16)),n=>n.toString(16).padStart(2,"0")).join("");
+ frame=document.createElement("iframe");frame.setAttribute("sandbox","allow-scripts");frame.setAttribute("referrerpolicy","no-referrer");frame.setAttribute("title",p.meta.title+" 互動賀卡");frame.setAttribute("allow","autoplay 'none'; camera 'none'; microphone 'none'; geolocation 'none'; payment 'none'");frame.srcdoc=frameDoc(p,token);$("empty").hidden=true;$("art").append(frame);$("nav").hidden=false;sceneList=[];updateNav();status("執行中…");
+}
+function send(action,extra={}){if(frame)frame.contentWindow.postMessage({token,action,...extra},"*")}
+function updateNav(){
+ $("prev").hidden=$("next").hidden=sceneList.length<2;$("dots").replaceChildren();
+ sceneList.forEach((s,i)=>{if(sceneList.length<2)return;const b=document.createElement("button");b.className="dot";b.setAttribute("aria-label",s.label||"第 "+(i+1)+" 頁");b.setAttribute("aria-current",String(index===i));b.addEventListener("click",()=>send("go",{index:i}));$("dots").append(b)});
+ $("next").textContent=sceneList[index]?.nextLabel||(index===sceneList.length-1?"回到封面":"下一頁");
+ $("pause").textContent=paused?"播放動畫":"暫停動畫";$("pause").setAttribute("aria-pressed",String(paused));
+}
+window.addEventListener("message",e=>{
+ if(!frame||e.source!==frame.contentWindow||e.origin!=="null"||e.data?.studio!==1||e.data.token!==token)return;
+ const m=e.data;
+ if(m.type==="scenes"&&Array.isArray(m.scenes)&&m.scenes.length<=12){sceneList=m.scenes.map(s=>({label:String(s?.label||"").slice(0,40),nextLabel:String(s?.nextLabel||"").slice(0,40)}));index=Number.isInteger(m.index)&&m.index>=0&&m.index<sceneList.length?m.index:0;updateNav()}
+ if(m.type==="pause"){paused=!!m.paused;updateNav()}
+ if(m.type==="error")status("賀卡程式錯誤："+String(m.message).slice(0,2000),true);
+ if(m.type==="log")status(String(m.message).slice(0,2000));
+ if(m.type==="ready"&&$("notice").hidden)status("賀卡已執行");
+});
+function guard(fn){return async(...args)=>{try{await fn(...args)}catch(e){status(String(e.message||e),true)}}}
+function click(id,fn){$(id).addEventListener("click",guard(fn))}
+function download(name,text,type){const url=URL.createObjectURL(new Blob([text],{type}));const a=document.createElement("a");a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000)}
+async function copy(value){try{await navigator.clipboard.writeText(value);status("已複製")}catch{window.prompt("複製以下內容：",value)}}
+function standalone(p){
+ return '<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>'+esc(p.meta.title)+'</title><style>'+$("studio-style").textContent+'</style></head><body><template id="layout">'+$("layout").innerHTML+'</template><script id="embedded" type="application/json">'+json(p)+'</'+'script><script id="app-script">'+$("app-script").textContent+'</'+'script></body></html>';
+}
+async function importFile(f){
+ if(!f)return;if(f.size>MAX)throw Error("檔案過大");
+ const text=await f.text();
+ if(/\.js$/i.test(f.name)){const p=blank();p.meta={...collect(false).meta};if(p.meta.title==="未命名賀卡")p.meta.title=f.name.replace(/\.js$/i,"");p.code=text;p.assets={...pkg.assets};install(validate(p))}
+ else if(/\.json$/i.test(f.name))install(validate(JSON.parse(text)));
+ else throw Error("請選擇 .js 或 .json");
+}
+async function addAssets(files){
+ const current=collect(false);const assets=Object.assign(Object.create(null),current.assets);
+ for(const f of files){if(f.size>4*1024*1024)throw Error("單一素材最大 4 MiB："+f.name);const data=await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=()=>reject(Error("無法讀取素材"));r.readAsDataURL(f)});if(!dataOK(data))throw Error("素材格式不支援："+f.name);assets[f.name]=data}
+ pkg=validate({...current,assets},false);drawAssets();status("素材已加入");
+}
+const promptText=`Christmas Card Studio v1｜AI 賀卡開發規範
+請依使用者指定美術、故事、祝福與互動，交付 UTF-8 的 card.js。不要輸出 HTML 文件、script 標籤、外部函式庫或遠端資源。以 DOM、SVG、Canvas 與 CSS 自行構成完整場景。預設賀卡為 4:5，可由平台更改比例。
+程式由 sandbox iframe 執行，只有 CardStudio.root 可作為畫面容器；透過 CardStudio.meta 讀取 title、sender、recipient、message、ratio；CardStudio.asset("檔名.png") 取得已上傳的 data URL（不存在時為 null）。
+單頁可直接建立 root 內的 DOM。多頁可呼叫 CardStudio.setScenes([{label:"封面",nextLabel:"打開賀卡",render(root,api){ /* 繪製；可回傳清理函式 */ }},{label:"內頁",nextLabel:"回到封面",render(root,api){ /* 繪製 */ }}])，上限 12 頁。CardStudio.go(index)、next()、previous() 可由卡片互動呼叫。每頁切換前會呼叫 render 回傳的清理函式；請自行取消計時器及事件監聽。CardStudio.onResize(fn) 傳回取消訂閱函式；fn 接收 {width,height}。CardStudio.onPause(fn) 接收布林值；CardStudio.paused 可讀取暫停狀態；自訂 requestAnimationFrame 迴圈應自行配合暫停。CardStudio.log(...args) 可回傳診斷。CardStudio.version 為 "1.0"。
+物件應可用滑鼠與觸控操作，按鈕應支援鍵盤。互動有狀態與回饋，例如門由關閉轉為打開、煙囪角色探頭、點亮燈飾、拖曳禮物。依照容器尺寸縮放，不溢出根元素。無障礙：尊重 prefers-reduced-motion；音效須由使用者操作觸發。不要存取父頁面、網路、Cookie、外部網站或私人資訊。避免長時間阻塞主執行緒。僅輸出完整 card.js，勿用省略號。
+`;
+click("toolsBtn",()=>editor($("editor").hidden));click("close",()=>editor(false));
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("editor").hidden)editor(false)});
+click("openBtn",()=>active?start(active):editor(true));
+click("upload",()=>$("file").click());
+$("file").addEventListener("change",guard(async e=>{try{await importFile(e.target.files[0])}finally{e.target.value=""}}));
+$("drop").addEventListener("dragover",e=>{e.preventDefault();$("drop").classList.add("over")});
+$("drop").addEventListener("dragleave",()=>$("drop").classList.remove("over"));
+$("drop").addEventListener("drop",guard(async e=>{e.preventDefault();$("drop").classList.remove("over");await importFile(e.dataTransfer.files[0])}));
+click("run",()=>{pkg=collect();start(pkg);editor(false)});
+click("stop",()=>{active=null;stop();clearNotice();status("已停止")});
+click("prev",()=>send("go",{index:index-1}));click("next",()=>send("go",{index:index+1}));
+click("pause",()=>send("pause",{paused:!paused}));click("restart",()=>{if(active)start(active)});
+click("full",async()=>{if(document.fullscreenElement)await document.exitFullscreen();else if($("art").requestFullscreen)await $("art").requestFullscreen();else throw Error("此瀏覽器不支援全螢幕")});
+click("prompt",()=>download("CardStudio-AI.txt",promptText,"text/plain;charset=utf-8"));
+click("addAsset",()=>$("assetFile").click());$("assetFile").addEventListener("change",guard(async e=>{try{await addAssets(e.target.files)}finally{e.target.value=""}}));
+click("save",()=>{pkg=collect(false);localStorage.setItem(KEY,JSON.stringify(pkg));status("草稿已儲存在此瀏覽器")});
+click("restore",()=>{const raw=localStorage.getItem(KEY);if(!raw)throw Error("尚無本機草稿");install(validate(JSON.parse(raw),false))});
+click("exportHtml",()=>{pkg=collect();download("greeting-card.html",standalone(pkg),"text/html;charset=utf-8");status("已匯出獨立 HTML，收件人可離線開啟")});
+click("exportJson",()=>{pkg=collect();const slug=$("slug").value.trim()?getSlug():"card";download(slug+".json",JSON.stringify(pkg,null,2),"application/json;charset=utf-8");status("已匯出 JSON。固定網址請提交至 cards/"+slug+".json")});
+click("share",async()=>{pkg=collect();const u=new URL(location.href);u.search="";u.hash="card="+encodeURIComponent(JSON.stringify(pkg));if(!/^https?:$/.test(u.protocol))throw Error("須由網站開啟才能產生分享網址");if(u.href.length>6000)throw Error("卡片太大，請匯出 HTML 或使用 GitHub 固定網址");await copy(u.href)});
+click("fixed",async()=>{const u=new URL("https://pocky5923.github.io/christmas-card-studio/");u.searchParams.set("card",getSlug());await copy(u.href);status("預定網址已產生；JSON 尚須提交至 GitHub 並完成 Pages 發布")});
+function publicCard(p){isPublic=true;document.body.classList.add("public");pkg=p;active=p;size(p);stop();clearNotice()}
+async function initial(){
+ sync();stop();const embedded=$("embedded");const hash=location.hash;
+ const slug=new URL(location.href).searchParams.get("card");
+ if(embedded){publicCard(validate(JSON.parse(embedded.textContent)));return}
+ if(hash.startsWith("#card=")){if(hash.length>6000)throw Error("分享網址超過限制");publicCard(validate(JSON.parse(decodeURIComponent(hash.slice(6)))));return}
+ if(slug){if(!/^[a-z0-9][a-z0-9-]{0,63}$/.test(slug))throw Error("卡片代號不合法");const res=await fetch("cards/"+slug+".json",{credentials:"omit",cache:"no-cache"});if(!res.ok)throw Error("尚未找到已發布的賀卡："+slug);const text=await res.text();if(utf8(text)>MAX)throw Error("賀卡超過 8 MiB");publicCard(validate(JSON.parse(text)));return}
+}
+initial().catch(e=>status(String(e.message||e),true));
+})();</script></body></html>
